@@ -1,0 +1,856 @@
+KPMG Illustrative Financial Statements - Private Equity, L.P.
+Source: KPMG LLP (January 2023) | For testing and development purposes only
+
+============================================================
+PAGE 4
+============================================================
+Private
+Equity, L.P.
+Please refer to the conditions of use on the inside cover of this publication.
+© 2023 KPMG LLP, a Delaware limited liability partnership and a member firm of the KPMG global organization of independent member firms affiliated with 1
+KPMG International Limited, a private English company limited by guarantee. All rights reserved. NDP416049-1B
+
+============================================================
+PAGE 5
+============================================================
+Private Equity, L.P.
+ASC 946-205-45-1 Statement of assets and liabilities
+December 31, 20XX
+Assets
+Investments, at fair value (cost $639,396,000) $769,440,000
+Digital assets, at fair value (cost 10,000,000) 11,200,000
+ASC 946-210-45-20 Cash and cash equivalents 8,215,000
+ASC 946-310-45-1 Interest and dividends receivable 500,000
+ASC 946-310-45-1 Due from related parties 57,000
+Due from cryptocurrency exchanges 92,000
+Escrow proceeds receivable 85,000
+ASC 505-10-45-2 Capital contributions receivable
+(1)
+900,000
+Other assets 26,000
+Total assets 790,515,000
+ASC 946-405-45-1 Liabilities
+Management fee payable 2,080,000
+ASC 480-10-45-1 Capital distributions payable 1,050,000
+Notes payable 100,000
+Accrued expenses and other liabilities 45,000
+Total liabilities 3,275,000
+ASC 946-20-50-14 Partners’ capital (2) $787,240,000
+1. See guidance in ASC paragraph 505-10-45-2 to determine classification of capital contributions receivable as an asset or as a
+reduction of partners’ capital.
+2. See Appendix B for an alternative presentation of partners’ capital.
+See accompanying notes to the financial statements.
+© 2023 KPMG LLP, a Delaware limited liability partnership and a member firm of the KPMG global organization of independent member firms affiliated with 2
+KPMG International Limited, a private English company limited by guarantee. All rights reserved. NDP416049-1B
+
+============================================================
+PAGE 6
+============================================================
+Private Equity, L.P.
+ASC 946-205-45-1 Schedule of investments(2)
+December 31, 20XX
+Percentage of
+partners’
+capital Cost Fair value
+Investments, at fair value
+Private operating companies
+ASC 946-210-50-6
+United States
+Consumer technology (57.8% of partners’ capital)
+Private Consumer Technology Company A
+Preferred stock, 30,000,000 shares 21.5% $140,000,000 $169,090,000
+Common stock, 10,000,000 shares 4.2 10,000,000 33,000,000
+Notes, X.X%, due 7/15/20XX, principal 1.5 10,000,000 12,000,000
+$10,000,000
+160,000,000 214,090,000
+Private Consumer Technology Company B
+Preferred stock, 10,000,000 shares 15.2 100,100,000 120,000,000
+Warrants, expire 1/31/20XX 0.4 596,000 3,000,000
+100,696,000 123,000,000
+Healthcare (14.4% of partners’ capital)
+Private Healthcare Company A
+Preferred stock, 7,500,000 shares 12.2 77,000,000 95,700,000
+Common stock, 2,000,000 shares 2.2 25,000,000 17,500,000
+102,000,000 113,200,000
+Private Healthcare Company B
+Contingent consideration 0.0 50,000 100,000
+Blockchain technology (0.60% of partners’ capital)
+Company A
+Preferred stock, 1,000,000 shares 0.6 3,000,000 4,300,000
+Total United States 57.8 365,746,000 454,690,000
+China
+Consumer technology (5.6% of partners’ capital)
+Private Consumer Technology Company C
+(1)
+Common stock, 15,000,000 shares 4.4 30,000,000 35,000,000
+Notes, X.X%, due 8/30/20XX, principal 1.0 5,000,000 8,000,000
+$5,000,000
+Warrants, expire 8/25/20XX 0.2 900,000 1,250,000
+Total China 5.6 35,900,000 44,250,000
+Total private operating companies 63.4 401,646,000 498,940,000
+1 Private Consumer Technology Company C is held by Subsidiary A, which is wholly owned by Private Equity, L.P.
+2 See Appendix A for a sample presentation of the schedule of investments for investments in private investment companies and
+Appendix B for an alternative presentation of the schedule of investments.
+See accompanying notes to the financial statements.
+© 2023 KPMG LLP, a Delaware limited liability partnership and a member firm of the KPMG global organization of independent member firms affiliated with 3
+KPMG International Limited, a private English company limited by guarantee. All rights reserved. NDP416049-1B
+
+============================================================
+PAGE 7
+============================================================
+Private Equity, L.P.
+Schedule of investments (continued)
+December 31, 20XX
+Percentage
+of partners’
+capital Cost Fair value
+Investments, at fair value
+Marketable equity securities United States
+Consumer technology
+Private Consumer Technology Company A
+Common stock,44,000,000 shares 18.4 $125,000,000 $145,000,000
+Public Consumer Technology Company B
+Common stock,32,000,000 shares 15.9 112,750,000 125,500,000
+Total marketable equity securities 34.3 237,750,000 270,500,000
+Total investments, at fair value 97.7% $639,396,000 $769,440,000
+The following table illustrates one way to present investments by type:
+Percentage
+of partners’
+Investments by type, at fair value capital Cost Fair value
+Total preferred stock 50.0% $320,100,000 $389,090,000
+Total common stock 44.7 302,750,000 356,000,000
+Total notes 2.5 15,000,000 20,000,000
+Total warrants 0.5 1,496,000 4,250,000
+Total contingent consideration 0.0 50,000 100,000
+Total investments, at fair value 97.7% $639,396,000 $769,440,000
+Percentage
+of partners’
+capital Cost Fair value
+Digital assets, at fair value
+Cryptocurrencies
+Digital Asset A, 1,200 units 0.8% $5,000,000 $6,000,000
+Digital Asset B, 1,150 units 0.6 5,000,000 5,200,000
+Total investment in digital assets, 1.4% $10,000,000 $11,200,000
+at fair value
+See accompanying notes to the financial statements.
+© 2023 KPMG LLP, a Delaware limited liability partnership and a member firm of the KPMG global organization of independent member firms affiliated with 4
+KPMG International Limited, a private English company limited by guarantee. All rights reserved. NDP416049-1B
+
+============================================================
+PAGE 8
+============================================================
+Private Equity, L.P.
+ASC 946-205-45-1 Statement of operations
+Year ended December 31, 20XX
+Investment income
+Interest $4,039,000
+ASC 946-830-45-39 Dividends (net of foreign withholding taxes of $200,000) 2,495,000
+Other income 100,000
+Total investment income 6,634,000
+ASC 946-220-45-3 Expenses
+ASC 946-20-45-4 Management fee, gross 16,000,000
+Management fee, offset (8,460,000)
+Management fee, net 7,540,000
+Professional fees and other 565,000
+Due diligence costs 1,132,000
+Broken deal costs 200,000
+Interest expense 375,000
+Total expenses 9,812,000
+ASC 946-220-45-5 Net investment loss (3,178,000)
+ASC 946-220-45-6 Realized and unrealized gain (loss) from investments and foreign currency
+ASC 946-830-45-1 to 4 Net realized gain from investments 25,165,000
+Realized gain on distribution of investments 200,000
+Net unrealized gain from investments 17,273,000
+Net realized gain from foreign currency transactions(1) 400,000
+Net unrealized gain from translation of assets and liabilities in foreign currencies(2) 800,000
+Net gain from investments and foreign currency 43,838,000
+ASC 946-220-45-7 Net income(3) $40,660,000
+1. Represents net gains or losses on assets or liabilities denominated in foreign currencies. If separate reporting of foreign currency effects
+on realized gains or losses from investments is elected, those amounts may be included in this caption.
+2. Represents the net change during the period from translating assets and liabilities denominated in foreign currencies.
+If separate reporting of foreign currency effects on net unrealized gains and losses from investments is elected, those amounts may be
+included in this caption.
+3. ASC paragraph 946-220-45-7 defines the sum of net investment income or loss and net realized and unrealized gain or loss from
+investments and foreign currency as net increase or decrease in net assets resulting from operations. Funds may describe this line item
+as net increase or decrease in net assets resulting from operations or net income or loss.
+See accompanying notes to the financial statements.
+© 2023 KPMG LLP, a Delaware limited liability partnership and a member firm of the KPMG global organization of independent member firms affiliated with 5
+KPMG International Limited, a private English company limited by guarantee. All rights reserved. NDP416049-1B
+
+============================================================
+PAGE 9
+============================================================
+Private Equity, L.P.
+ASC 946-205-45-1, 3 Statement of changes in partners’ capital
+and 5
+Year ended December 31, 20XX
+ASC 946-505-50-2,
+ASC 946-505-50-3 General Partner Limited Partners Total
+Partners’ capital, beginning of year $75,884,000 $682,957,000 $758,841,000
+Capital contributions 250,000 24,750,000 25,000,000
+Capital distributions (373,000) (36,888,000) (37,261,000)
+ASC 946-205-45-3 Allocation of net income(1)
+Net investment loss (31,000) (3,147,000) (3,178,000)
+Net realized gain from investments 251,000 24,914,000 25,165,000
+Realized gain on distribution of 2,000 198,000 200,000
+investments
+Net unrealized gain from investments 173,000 17,100,000 17,273,000
+Net realized gain from foreign currency 4,000 396,000 400,000
+transactions
+Net unrealized gain from translation
+of assets and liabilities in 8,000 792,000 800,000
+foreign currencies
+ASC 946-20-45-4 Carried interest to general partner 8,051,000 (8,051,000) —
+Net income after carried interest to 8,458,000 32,202,000 40,660,000
+General Partner
+ASC 946-505-50-3 Partners’ capital, end of year $84,219,000 $703,021,000 $787,240,000
+1. ASC paragraph 946-205-45-5 permits nonregistered investment partnerships to combine the statement of changes in net assets with the
+statement of changes in partners’ capital if the information in ASC paragraph 946-205-45-3 is presented. AAG-INV Chapter 7 states that
+the alternative presentation in Appendix B may be used when the information in ASC paragraph 946-205-45- 3 is presented in the
+financial statements, and it is considered more meaningful to users of the financial statements.
+See accompanying notes to the financial statements.
+© 2023 KPMG LLP, a Delaware limited liability partnership and a member firm of the KPMG global organization of independent member firms affiliated with 6
+KPMG International Limited, a private English company limited by guarantee. All rights reserved. NDP416049-1B
+
+============================================================
+PAGE 10
+============================================================
+Private Equity, L.P.
+ASC 946-205-45-1 Statement of cash flows
+Year ended December 31, 20XX
+Cash flows from operating activities
+Net income $40,660,000
+ASC 230-10-45-28 Adjustments to reconcile net income to net cash provided by operating activities:
+Net realized gain from investments (25,165,000)
+Realized gain on distribution of investments (200,000)
+Net unrealized gain from investments (17,273,000)
+Net realized gain from foreign currency transactions (400,000)
+Net unrealized gain from translation of assets and liabilities in foreign currencies (800,000)
+ASC-230-10-45-7, Purchases of investments (63,589,000)
+ASC 230-10-45-20 Purchases of digital assets (12,000,000)
+and ATQA 6910.20 Proceeds from sales of investments 91,197,000
+Proceeds from sales of digital assets 2,000,000
+Changes in operating assets and liabilities:
+Interest and dividends receivable 400,000
+Due from related parties (7,000)
+Escrow proceeds receivable 407,000
+Other assets 42,000
+Management fee payable 125,000
+Due to related parties (35,000)
+Accrued expenses and other liabilities 29,000
+Net cash provided by operating activities 15,391,000
+ASC 230-10-45-14
+Cash flows from financing activities
+and 15,
+ASC 230-10-45-26 Proceeds from contributions 24,100,000
+ASC 230-10-50-5 Payments for capital distributions (35,131,000)
+Proceeds from notes payable 2,000,000
+Repayments of notes payable (2,700,000)
+Net cash used in financing activities (11,731,000)
+ASC 230-10-45-24 Net increase in cash and cash equivalents (including restricted cash) 3,660,000
+ASC 230-10-45-24 Cash and cash equivalents (including restricted cash), beginning of year 4,555,000
+ASC 230-10-45-24 Cash and cash equivalents (including restricted cash), end of year $8,215,000
+[Include the following disclosure if cash, cash equivalents, and amounts generally described as
+restricted cash are presented in more than one line item within the statement of assets and
+liabilities.] At December 31, 20xx, the amounts included in cash and cash equivalents
+(including restricted cash) include the following
+See accompanying notes to the financial statements.
+© 2023 KPMG LLP, a Delaware limited liability partnership and a member firm of the KPMG global organization of independent member firms affiliated with 7
+KPMG International Limited, a private English company limited by guarantee. All rights reserved. NDP416049-1B
+
+============================================================
+PAGE 11
+============================================================
+Private Equity, L.P.
+Statement of cash flows (continued)
+Year ended December 31, 20XX
+December 31,
+Statement of assets and liabilities
+20XX
+ASC 230-10-50-8 Cash and cash equivalents $7,215,000
+Restricted cash 1,000,000
+Total cash and cash equivalents (including restricted cash) $8,215,000
+Supplemental disclosure of cash flow information
+ASC 230-10-50-2 Cash paid during the year for interest $350,000
+Supplemental disclosure of noncash financing activities
+ASC 230-10-50-3 Distribution of securities, at fair value (cost basis of $2,000,000) $2,200,000
+See accompanying notes to the financial statements.
+© 2023 KPMG LLP, a Delaware limited liability partnership and a member firm of the KPMG global organization of independent member firms affiliated with 8
+KPMG International Limited, a private English company limited by guarantee. All rights reserved. NDP416049-1B
+
+============================================================
+PAGE 12
+============================================================
+Private Equity, L.P.
+Notes to financial statements
+December 31, 20XX
+ASC 275-10-50-2 1. Organization
+[This note should be tailored to the Fund’s specific nature of operations.] Private Equity, L.P. (the
+Fund), a Delaware investment limited partnership, commenced operations on [Month, Date, Year]. The
+Fund was organized to [Include a description of the Fund’s investment objectives]. The Fund is
+managed by General Partner, LLC (the General Partner) and Investment Manager, LLC (the U.S.
+Investment Manager). [If applicable:] The U.S. Investment Manager is registered with the U.S.
+Securities and Exchange Commission as an investment adviser under the Investment Advisers Act of
+1940.
+The Fund commenced on [Month, Date, Year] and will expire on [Month, Date, Year], but may be
+extended for up to two consecutive one-year periods or dissolved or terminated prior to expiration in
+accordance with the Limited Partnership Agreement (the Agreement). The Fund’s commitment period
+ended on [Month, Date, Year].
+ASC 235-10-50-1, 2. Summary of significant accounting policies
+ASC 235-10-50-3 The significant accounting policies followed by the Fund are:
+ASC 946-10-50-1
+Basis of presentation
+The financial statements have been prepared in accordance with U.S. generally accepted accounting
+principles (GAAP). The Fund is an investment company and follows the accounting and reporting
+guidance in the Financial Accounting Standards Board’s (FASB) Accounting Standards Codification
+(ASC) Topic 946, Financial Services—Investment Companies.
+ASC 810-10-50-1 Principles of consolidation
+[If applicable for consolidated financial statements: If consolidated financial statements are
+presented, the financial statements should be referred to as consolidated financial statements
+throughout. In addition, a Fund should apply the disclosure requirements in ASC Section 810-10-
+50 if the Fund has consolidated other entities in which it has a controlling financial interest and
+is not required to measure at fair value in accordance with ASC Topic 946.]
+The Fund consolidates variable interest entities (VIEs) for which it is the primary beneficiary, generally
+as a result of having the power to direct the activities that most significantly affect the VIE’s economic
+performance and holding variable interests that convey to the Fund the obligation to absorb losses or the
+right to receive benefits that could potentially be significant to the VIE. The Fund consolidates entities
+that are not VIEs when it has a controlling financial interest as a result of majority voting control. The
+Fund is precluded from consolidating entities that are not investment companies when it is required to
+measure those entities at fair value in accordance with ASC Topic 946.
+The accompanying consolidated financial statements include the accounts of the Fund and its wholly
+owned and controlled subsidiary, Subsidiary A, which is not a VIE. Subsidiary A is an investment
+company established for the general purpose of executing specific investment transactions on behalf of
+the Fund. All significant intercompany accounts and transactions have been eliminated in the
+accompanying consolidated financial statements. [If applicable:] At December 31, 20XX, the Fund does
+not hold variable interests in any VIEs for which it is the primary beneficiary.
+Principles of combination
+[If applicable for combined financial statements: If combined financial statements are presented,
+then financial statements should be referred to as combined financial statements throughout.]
+Combined financial statements are presented for commonly controlled entities when they are likely to be
+more meaningful than their separate financial statements. The combined financial statements include the
+accounts of Fund B and C (collectively, the Fund). All intercompany accounts and transactions have
+been eliminated in combination.
+© 2023 KPMG LLP, a Delaware limited liability partnership and a member firm of the KPMG global organization of independent member firms affiliated with 9
+KPMG International Limited, a private English company limited by guarantee. All rights reserved. NDP416049-1B
+
+============================================================
+PAGE 13
+============================================================
+Private Equity, L.P.
+Notes to financial statements
+December 31, 20XX
+2. Summary of significant accounting policies (continued)
+ASC 275-10-50-4 Use of estimates
+Preparing financial statements in accordance with GAAP requires management to make estimates and
+assumptions in determining the reported amounts of assets and liabilities, including the fair value of
+investments, and disclosure of contingent assets and liabilities as of the date of the financial statements
+and the reported amounts of income and expense during the reporting period. Actual results could differ
+from those estimates.
+ASC 946-320-25-1 to 25-2 Investment transactions and related investment income
+Securities transactions are accounted for on a trade-date basis. Securities transactions outside
+conventional channels are recorded as of the date the Fund obtains a right to demand the securities
+purchased or to collect the proceeds of sale, and incurs an obligation to pay the price of the securities
+purchased or to deliver the securities sold, respectively.
+[As applicable include accounting policy of the fund that addresses recognition and
+ASC 610-20-25-6 to 25-7 derecognition of cryptocurrency transactions such as] Cryptocurrency transactions are recorded
+when the Fund has obtained control over the cryptocurrency when purchased or has transferred control
+of the cryptocurrency when sold. In determining when control of the cryptocurrency has been obtained
+or transferred, the Fund evaluates when it or the counterparty has the ability to direct the use of and
+obtain substantially all of the benefits of the cryptocurrency.
+ASC 946-320-40-1 Realized gains and losses on investment transactions are determined using cost calculated on [a
+specific identification] [an average cost] basis.
+[If applicable:] Realized gains or losses on distribution of investments represent the difference between
+the original cost of the investments, determined using specific identification and the related market price
+on the distribution date. When investment securities are distributed to the partners, gains or losses are
+classified as realized.
+ASC 946-320-35-5 [If applicable:] Distributions that represent returns of capital in excess of cumulative profits and losses
+S-X Rule 6-03(g) are credited to investment cost rather than investment income. Dividends are recorded on the ex-
+dividend date and interest is recognized on an accrual basis.
+ASC 946-830-45-34 [If applicable:] Withholding taxes on foreign dividends have been provided for in accordance with the
+Fund’s understanding of the applicable country’s tax rules and rates
+ASC 946-320-35-20 [If applicable:] Discounts and premiums to the face amount of debt securities are accreted and
+amortized using the effective interest rate method over the lives of the respective debt securities. [If
+applicable:] Premiums to the face amount of callable debt securities that have noncontingent call
+features that are callable at fixed prices and on preset dates are amortized using the effective interest
+rate method to the next call date when a call option at a specified price becomes exercisable. If there is
+no remaining premium or if there are no further call dates, the Fund resets the effective yield using the
+payment terms of the debt security.
+ASC 946-320-17 to 19, [If applicable:] Interest income is no longer accrued, and interest receivable is written off when deemed
+ASC 310-10-35-8 to 11, uncollectible. [If applicable:] Discounts to the face amount of debt securities are not accreted and
+ASC 946-320-30-4 amortized to the extent that interest income is not expected to be realized.
+ASC 230-10-50-1 Cash, cash equivalents and restricted cash
+Cash represents cash on hand and demand deposits held at financial institutions. Cash equivalents
+ASC 825-10-50-20 include short-term highly liquid investments of sufficient credit quality that are readily convertible to known
+and 21 amounts of cash and have original maturities of three months or less. Cash equivalents are carried at
+cost, plus accrued interest, which approximates fair value. Cash equivalents are held to meet short-term
+liquidity requirements, rather than for investment purposes. Cash and cash equivalents are held at major
+financial institutions and are subject to credit risk to the extent those balances exceed applicable Federal
+Deposit Insurance Corporation (FDIC) or Securities Investor Protection Corporation (SIPC) limitations.
+© 2023 KPMG LLP, a Delaware limited liability partnership and a member firm of the KPMG global organization of independent member firms affiliated with 10
+KPMG International Limited, a private English company limited by guarantee. All rights reserved. NDP416049-1B
+
+============================================================
+PAGE 14
+============================================================
+Private Equity, L.P.
+Notes to financial statements
+December 31, 20XX
+2. Summary of significant accounting policies (continued)
+Restricted cash is subject to a legal or contractual restriction by third parties as well as a restriction as to
+withdrawal or use, including restrictions that require the funds to be used for a specified purpose and
+restrictions that limit the purpose for which the funds can be used. The Fund considers [The Fund should
+include a description of what balance sheet items are restricted] to be restricted cash.
+[In addition, a fund should disclose the nature of restrictions on cash, cash equivalents, and
+amounts described as restricted cash.]
+Foreign currency translation
+Assets and liabilities denominated in foreign currencies are translated into U.S. dollar amounts at the
+date of valuation. Transactions denominated in foreign currencies, including purchases and sales of
+investments, and income and expenses, are translated into U.S. dollar amounts on the date of those
+transactions. Adjustments arising from foreign currency transactions are reflected in the statement of
+operations.
+[Include if the Fund does not separately report foreign currency exchange effects from realized
+and unrealized gains and losses from investments:]
+ASC 946-220-50-2 The Fund does not isolate that portion of the results of operations arising from the effect of changes in
+foreign exchange rates on investments from fluctuations arising from changes in market prices of
+investments held. Those fluctuations are included in net realized and unrealized gain or loss from
+investments in the statement of operations.
+Reported net realized gain (loss) from foreign currency transactions arises from sales of foreign
+currencies, currency gains or losses realized between the trade and settlement dates on securities
+transactions, and the difference between the amounts of dividends, interest, and foreign withholding
+taxes recorded on the Fund’s books and the U.S. dollar equivalent of the amounts actually received or
+paid. Net unrealized gain (loss) from translation of assets and liabilities in foreign currencies arises from
+changes in the fair values of assets and liabilities, other than investments in securities at the end of the
+period, resulting from changes in exchange rates.
+[Include if the Fund separately reports foreign currency exchange effects from realized and
+unrealized gains and losses from investments:]
+ASC 946-220-50-2 The Fund isolates that portion of the results of operations arising from the effect of changes in foreign
+exchange rates on investments from fluctuations arising from changes in market prices of investments
+held.
+ASC 946-830-50-1 Reported net realized gain (loss) from foreign currency transactions arises from sales of portfolio
+securities; sales and maturities of short-term securities; sales of foreign currencies; currency gains or
+losses realized between the trade and settlement dates on securities transactions; and the difference
+between the amounts of dividends, interest, and foreign withholding taxes recorded on the Fund’s books
+and the U.S. dollar equivalent of the amounts actually received or paid. Net unrealized gain (loss) from
+translation of assets and liabilities in foreign currencies arises from changes in the fair values of assets
+and liabilities, including investments in securities at the end of the period, resulting from changes in
+exchange rates.
+Fair value – Hierarchy of fair value
+The Fund determines fair value based on assumptions that market participants would use in pricing an
+asset or liability in the principal or most advantageous market. When considering market participant
+assumptions in fair value measurements, the following fair value hierarchy distinguishes between
+observable and unobservable inputs, which are categorized in one of the following levels:
+Level 1 – Unadjusted quoted prices in active markets for identical assets or liabilities that the Fund is
+able to access.
+© 2023 KPMG LLP, a Delaware limited liability partnership and a member firm of the KPMG global organization of independent member firms affiliated with 11
+KPMG International Limited, a private English company limited by guarantee. All rights reserved. NDP416049-1B
+
+============================================================
+PAGE 15
+============================================================
+Private Equity, L.P.
+Notes to financial statements
+December 31, 20XX
+2. Summary of significant accounting policies (continued)
+Level 2 – Inputs, other than quoted prices included in Level 1, that are observable either directly or
+indirectly. These inputs may include (a) quoted prices for similar assets in active markets, (b) quoted
+prices for identical or similar assets in markets that are not active, (c) inputs other than quoted prices that
+are observable for the asset, or (d) inputs derived principally from or corroborated by observable market
+data by correlation or other means
+Level 3 – Inputs that are unobservable and significant to the entire fair value measurement.
+[If applicable:] Investments in private investment companies measured using net asset value as a
+practical expedient are not categorized within the fair value hierarchy.
+The availability of valuation techniques and observable inputs can vary from investment to investment
+and are affected by a wide variety of factors, including the type of investment, whether the investment is
+new and not yet established in the marketplace, the liquidity of markets, and other characteristics
+particular to the transaction. To the extent that valuation is based on models or inputs that are less
+observable or unobservable in the market, determining fair value requires more judgment. Because of
+the inherent uncertainty of valuation, estimated values may be materially higher or lower than the values
+that would have been used had a ready market for the investments existed. Therefore, the degree of
+judgment exercised by the Fund in determining fair value is greatest for investments categorized in
+Level 3
+In some circumstances, the inputs used to measure fair value might be categorized within different levels
+of the fair value hierarchy. In those instances, the fair value measurement is categorized in its entirety in
+the fair value hierarchy based on the lowest level input that is significant to the fair value measurement.
+ASC 820-10-50-2(bbb), Fair value – Valuation techniques and inputs
+ASC 820-10-50-1(a)
+[The following includes examples of valuation techniques and inputs used by investment
+companies. These examples do not include all possible investment types or valuation techniques
+and inputs that may apply to a particular type of investment. A fund’s disclosures should be
+tailored to describe the valuation techniques and inputs used under the specific facts and
+circumstances of the fund, including the extent to which valuations are obtained from third-party
+pricing services or broker quotations.]
+When determining fair value, the Fund uses valuation techniques that maximize the use of
+observable inputs and minimize the use of unobservable inputs. The valuation techniques used by
+the Fund to determine fair value are considered to be market or income approaches.
+The market approach includes valuation techniques that use prices and other relevant information
+generated by market transactions involving identical or comparable assets, liabilities, or a group of
+assets and liabilities. The Fund generally uses the market approach to value [Include categories of
+investments valued using a market approach as applicable, such as the following:] exchange-
+traded securities and exchange-traded derivatives.
+[Alternative language for the market approach specific to nonmarketable or privately held
+investments:] The market approach includes valuation techniques that use observable market data
+(e.g., current trading and/or acquisition multiples) of comparable companies and applying the data
+to key financial metrics of the investment. The comparability (as measured by size, growth profile,
+and geographic concentration, among other factors) of the identified set of comparable companies
+to the investment is considered in applying the market approach. The Fund generally uses the
+market approach to value [Include other categories of investments as applicable such as:] equity
+investments in private operating companies.
+The income approach includes valuation techniques that measure the present value of anticipated
+future economic benefits (i.e., net cash flows). The estimated net cash flows are forecast over the
+expected remaining economic life and discounted to present value using a discount rate
+commensurate with the level of risk associated with the expected cash flows. The Fund generally
+uses the income approach to [Include categories of investments valued using an income approach
+as applicable, such as:] value equity and debt investments in private operating companies.
+© 2023 KPMG LLP, a Delaware limited liability partnership and a member firm of the KPMG global organization of independent member firms affiliated with 12
+KPMG International Limited, a private English company limited by guarantee. All rights reserved. NDP416049-1B
+
+============================================================
+PAGE 16
+============================================================
+Private Equity, L.P.
+Notes to financial statements
+December 31, 20XX
+ASC 946-325 2. Summary of significant accounting policies (continued)
+ASC 946-325-32-1 Cryptocurrency
+[Refer to KPMG’s Executive Summary: Accounting for crypto assets – Investment Companies,
+for an overview of accounting for crypto intangible assets by investment companies] Digital
+assets are stated at fair value and generally valued using prices as reported on reputable and liquid
+exchanges and [Include accounting policy of investment company to determine the cut-off to
+value its cryptocurrency assets, for example whether the Fund uses the market prices of its
+crypto assets at a time other than close of its reporting period such as:] may involve utilizing an
+average of bid and ask quotes using prices provided by such exchanges at a specified time of
+determination on the last day of its reporting period.
+When determining a principal market for cryptocurrencies, the Fund identifies publicly available, well
+established cryptocurrency exchanges that are accessible to the Fund, and considers factors including
+the recent price activity of an exchange, liquidity, and security and stability of an exchange, to determine
+which exchanges to utilize.
+While some digital assets are traded in active markets and are valued based on quoted prices other
+digital assets may be more thinly-traded or subject to irregular trading activity. To the extent that digital
+assets are actively traded and valuation adjustments are not applied, they are categorized in Level 1 of
+the fair value hierarchy. Digital assets traded on inactive markets are generally categorized in Level 2
+of the fair value hierarchy.
+Marketable equity securities
+The Fund values equity securities that are traded on a national securities exchange at their last reported
+sales price. The Fund generally values equity securities traded in over-the-counter (OTC) markets and
+listed securities for which no sale was reported on that date at [the price within the bid-ask spread
+that best represents fair value] [their last reported bid price if held long, and last reported ask
+price if sold short]. To the extent that equity securities are actively traded and valuation adjustments
+are not applied, they are categorized in Level 1 of the fair value hierarchy. Equity securities traded on
+inactive markets or valued by reference to similar instruments are generally categorized in Level 2 of
+the fair value hierarchy.
+Private operating companies
+Investments in private operating companies may consist of common stock, preferred stock, and debt
+of privately owned portfolio companies. At each measurement date, the Fund reviews the valuation of
+each investment and records adjustments as necessary to reflect the expected exit value of the
+investment under current market conditions. Ongoing reviews by the Fund’s management are based
+on an assessment of the type of investment, the stage in the lifecycle of the portfolio company, and
+trends in the performance and credit profile of each portfolio company as of the measurement date.
+The [Fund values] [Fund uses an independent pricing service to value] private operating
+companies using an income approach or a market approach. In certain instances, the Fund may use
+multiple valuation approaches for a particular investment and estimate its fair value based on a
+weighted average or a selected outcome within a range of multiple valuation results. The decision to
+use a valuation approach will depend on the investment type and the information available.
+When applying valuation techniques used to determine fair value, the Fund assumes a reasonable
+period of time for estimating cash flows and considers the financial condition and operating results of
+the portfolio company, the nature of the investment, restrictions on marketability, market conditions,
+foreign currency exposures, and other factors. When determining the fair value of investments, the
+Fund exercises significant judgment and uses the best information available as of the measurement
+date. Due to the inherent uncertainty of valuations, the fair values reflected in the financial statements
+as of the measurement date may differ from (1) values that would have been used had a readily
+available market existed for those investments and (2) the values that may ultimately be realized.
+© 2023 KPMG LLP, a Delaware limited liability partnership and a member firm of the KPMG global organization of independent member firms affiliated with 13
+KPMG International Limited, a private English company limited by guarantee. All rights reserved. NDP416049-1B
+
+============================================================
+PAGE 17
+============================================================
+Private Equity, L.P.
+Notes to financial statements
+December 31, 20XX
+2. Summary of significant accounting policies (continued)
+[Examples of income approach input technique disclosures:] Inputs used under an income
+approach may include annual projected cash flows for each investment through their expected remaining
+economic life discounted to present value using appropriate risk-adjusted discount rates. These cash
+flow assumptions may be probability weighted to reflect the risks associated with achieving expected
+performance levels across various business scenarios. Inputs used under an income approach may
+include an assessment of the credit profile of the portfolio company as of the measurement date; the
+operating performance of the portfolio company; trends in the liquidity and financial leverage ratios as of
+the measurement date; and an assessment of the portfolio company’s business enterprise value,
+liquidation value, and debt repayment capacity of each subject debt investment. In addition, inputs may
+include an assessment of potential yield adjustments for each debt investment based on trends in the
+credit profile of the portfolio company and trends in the interest rate environment as of the measurement
+date.
+[Examples of market approach input technique disclosures:] Inputs used under a market approach
+may include valuation multiples applied to corresponding performance metrics, such as earnings before
+interest, taxes, depreciation, and amortization (EBITDA); revenue; or net earnings. The selected
+valuation multiples were estimated through a comparative analysis of the performance and
+characteristics of each investment within a range of comparable companies or transactions in the
+observable marketplace. In addition, recent merger and acquisition transactions of comparable
+companies may be used as a basis to develop implied valuation multiples. Investment valuations using
+the market approach may also consider factors such as liquidity, credit, and market risk factors of the
+portfolio company.
+ASC 946-235-50-5(b) [Examples of probability weighted expected return method disclosures:] The probability weighted
+expected return method is based on an estimate of expected fair value as analyzed through various
+liquidity scenarios. Fair value is determined for a given scenario at the time of the future liquidity event
+and discounted back to the valuation date using a risk-adjusted discount rate. To determine fair value,
+the present values under each scenario are weighted based on the expected probability of each scenario
+occurring.
+[Examples of option pricing model disclosures:] The option pricing model treats a portfolio company’s
+common stock and preferred stock as call options on the enterprise or equity value of the portfolio
+company, with exercise or strike prices based on the characteristics of each series or class of equity in
+the portfolio company’s capital structure (e.g., the liquidation preference of a given series of preferred
+stock). This method is sensitive to certain key assumptions, such as volatility and time to exit, that are
+not observable.
+Investments in private operating companies are generally categorized in Level 3 of the fair value
+hierarchy.
+Restricted securities of public companies
+Restricted securities of public companies cannot be offered for sale to the public until the issuer complies
+with certain statutory or contractual requirements. The Fund generally values restricted securities of
+public companies at a discount to similar publicly traded companies when the restriction is specific to the
+security. The Fund considers the type and duration of the restriction, but in no event does the valuation
+exceed the listed price on any major securities exchange.
+Restricted securities of public companies are generally categorized in Level 2 of the fair value hierarchy.
+However, to the extent that significant inputs used to determine liquidity discounts are unobservable,
+restricted securities in public companies may be categorized in Level 3 of the fair value hierarchy.
+Warrants
+The Fund values warrants that are traded on an exchange at their last reported sales price. The Fund
+values OTC or nontraded warrants using the Black-Scholes option pricing model, which takes into
+account the contract terms (including the strike price and contract maturity) and multiple inputs (including
+time value, volatility, equity prices, interest rates, and currency rates). Warrants that are traded on an
+exchange in an active market are generally classified in Level 1 of the fair value hierarchy. Warrants that
+are traded on the OTC market are generally classified in Level 2 or 3 of the fair value hierarchy.
+© 2023 KPMG LLP, a Delaware limited liability partnership and a member firm of the KPMG global organization of independent member firms affiliated with 14
+KPMG International Limited, a private English company limited by guarantee. All rights reserved. NDP416049-1B
+
+============================================================
+PAGE 18
+============================================================
+Private Equity, L.P.
+Notes to financial statements
+December 31, 20XX
+2. Summary of significant accounting policies (continued)
+Private investment companies
+The Fund values private investment companies using the net asset values provided by the underlying
+private investment companies as a practical expedient. The Fund applies the practical expedient to
+private investment companies on an investment-by-investment basis, and consistently with the Fund’s
+entire position in a particular investment, unless it is probable that the Fund will sell a portion of an
+investment at an amount different from the net asset value (NAV) of the investment. [See Appendix A
+for additional disclosures for investments in private investment companies that are not valued
+using NAV as a practical expedient.]
+Special-purpose vehicles
+Special-purpose vehicles (SPVs) consist of [common stock, limited partnership interests, etc.] in
+unconsolidated entities that invest directly or indirectly in private equity or debt securities, real estate, or
+intangible property. The valuation of the Fund’s SPVs may depend on whether the SPV is required to be
+accounted for as an investment company under GAAP ASC Topic 946.
+If an SPV is accounted for as an investment company, the Fund generally values the investment, as a
+practical expedient, using the NAV provided by the SPV when the NAV is calculated in a manner
+consistent with GAAP for investment companies. The Fund applies the practical expedient to eligible
+SPVs on an investment-by-investment basis and consistently with the Fund’s entire position in a
+particular investment, unless it is probable that the Fund will sell a portion of an investment at an amount
+different from the NAV of the investment.
+If an SPV is not accounted for as an investment company, the SPV may be valued in its entirety using
+an income approach or a market approach. [See Private Operating Companies for examples of
+valuation techniques and inputs that may apply to investments in SPVs.] In certain instances, an
+SPV may be valued based on an evaluation of the net assets of the SPV, whereby the assets and
+liabilities of the SPV are valued based on each underlying investment within the SPV, incorporating
+valuations that consider financing and sales transactions with third parties, expected cash flows, and
+market-based information including comparable transactions and performance multiples, among other
+factors.
+SPVs are generally categorized in Level 3 of the fair value hierarchy. [Note: This does not apply to
+investments in SPVs valued using NAV as a practical expedient.]
+Contingent consideration
+[If applicable:] The Fund recognizes contingent consideration from the sale of liquidated investments
+as a financial asset measured at fair value. [Describe the valuation inputs and techniques used to
+measure contingent consideration recognized as a financial asset.]
+Fair value of financial instruments
+[If the fund is subject to the disclosure requirements under ASC Section 825-10-50, include
+disclosures as required by ASC paragraphs 825-10-50-10 through 19. The following example may
+be appropriate when the fair value of certain financial instruments approximates their carrying
+amounts:] The fair value of certain of the Fund’s financial instruments, including [list specific
+receivables and payables and the corresponding amounts if not evident elsewhere in the financial
+statements], approximates the carrying amounts presented in the statement of assets and liabilities, due
+to the short-term nature of these instruments.
+[The following example includes required disclosures when a fund has incurred a liability for
+unrecognized tax benefits. A fund may tailor its disclosures where appropriate if it has not
+incurred a liability for unrecognized tax benefits.]
+© 2023 KPMG LLP, a Delaware limited liability partnership and a member firm of the KPMG global organization of independent member firms affiliated with 15
+KPMG International Limited, a private English company limited by guarantee. All rights reserved. NDP416049-1B
+
+============================================================
+PAGE 19
+============================================================
+Private Equity, L.P.
+Notes to financial statements
+December 31, 20XX
+AAG-INV 7.189 2. Summary of significant accounting policies (continued)
+Income taxes
+The Fund does not record a provision for U.S. federal, state, or local income taxes, because the partners
+report their share of the Fund’s income or loss on their income tax returns. [If applicable:] However,
+certain U.S. dividend income and interest income may be subject to a maximum 30% withholding tax for
+limited partners that are foreign entities or foreign individuals. [If applicable:] Further, certain non-U.S.
+dividend income and interest income may be subject to a tax at prevailing treaty or standard withholding
+rates with the applicable country or local jurisdiction. The Fund files an income tax return in the U.S.
+federal jurisdiction and may file income tax returns in various- U.S. states [If applicable:] and foreign
+jurisdictions. Generally, the Fund is subject to income tax examinations by [Federal] [list applicable
+states] [Foreign jurisdictions] for years after 20XX.
+The Fund is required to determine whether its tax positions are more likely than not to be sustained upon
+examination by the applicable taxing authority based on the technical merits of the position.
+Tax positions not deemed to meet a more likely than not threshold would be recorded as a tax expense
+in the current year.
+At December 31, 20XX, the Fund recorded a liability for unrecognized tax benefits of $XXX,000 related
+to its tax positions. [Include a description of the uncertainty in tax positions, for example,
+investment gains from certain foreign jurisdictions where the Fund has elected not to file an
+income tax return.]
+[The following are examples that may apply to the Fund’s assessment of possible changes in
+unrecognized tax benefits over the next 12 months:]
+1 The Fund has determined that it is reasonably possible that the total amount of the unrecognized tax
+benefits will [increase] [decrease] by approximately [Include an amount or a range of the
+reasonably possible changes in unrecognized tax benefits] within the next 12 months as a result
+of [Describe the nature of events that can cause a significant change in unrecognized tax
+benefits, including, but not limited to, settlements, expiration of statutes of limitations,
+changes in tax law, and new authoritative rulings].
+2 The Fund has determined that it is reasonably possible that the total amount of the unrecognized tax
+benefits will [increase] [decrease] within the next 12 months as a result of [Describe the nature of
+events that can cause a significant change in unrecognized tax benefits, including, but not
+limited to, settlements, expiration of statutes of limitations, changes in tax law, and new
+authoritative rulings]. Until formal resolutions are reached between the Fund and tax authorities,
+the amount of a possible ultimate settlement with respect to the effect on unrecognized tax benefits
+is not readily determinable.
+3 The Fund does not expect that its assessment related to unrecognized tax benefits will materially
+change over the next 12 months. However, the Fund’s conclusions may be subject to review and
+adjustment at a later date based on factors including, but not limited to, the nexus of income among
+various tax jurisdictions; compliance with U.S. federal, U.S. state, and foreign tax laws; and changes
+in the administrative practices and precedents of the relevant taxing authorities.
+ASC 740-10-50-15(c), The Fund recognizes interest and penalties related to unrecognized tax benefits in interest expense and
+ASC 740-10-50-19 other expenses, respectively. During the year ended December 31, 20XX, the Fund recognized $XX,XXX
+and $XXX,XXX, respectively, related to interest and penalties. At December 31, 20XX, the Fund accrued
+$XX,XXX and $XX,XXX, respectively, for the payment of interest and penalties.
+[The Bipartisan Budget Act of 2015 (the Budget Act) provides for assessment and collection of
+imputed underpayment of tax, interest and penalties at the partnership level. A fund that is
+subject to imputed underpayments at the partnership level under the Budget Act collection
+mechanism should consider appropriate disclosures of its partnership status under the tax law
+(e.g. the existence of the collection mechanism and the fund’s ability to elect out or make a ‘push-
+out election’) and potential partner obligations resulting from imputed underpayments.
+If a fund is able to make a push-out election, it should consider disclosing the status of tax audits
+and its assessment of its partners’ potential obligations.
+© 2023 KPMG LLP, a Delaware limited liability partnership and a member firm of the KPMG global organization of independent member firms affiliated with 16
+KPMG International Limited, a private English company limited by guarantee. All rights reserved. NDP416049-1B
+
+============================================================
+PAGE 20
+============================================================
+Private Equity, L.P.
+Notes to financial statements
+December 31, 20XX
+2. Summary of significant accounting policies (continued)
+If a fund is unable to make the push-out election or has forfeited its right to make the election,
+the recognition and disclosure guidance under ASC Topic 450, Contingencies, would apply.]
+Organization costs
+ASC 720-15-25-1
+Organization costs are expensed as incurred.
+ATQA 4110.01 Syndication costs
+Syndication costs represent costs incurred in connection with the syndication of limited partnership
+interests. These costs are reflected as a direct reduction of partners’ capital. Approximately $150,000
+was incurred for syndication costs in the initial year of the Fund.
+Due diligence costs and broken deal costs
+Costs and expenses incurred related to sourcing, investigating, identifying, analyzing, and pursuing
+potential portfolio investments are expensed as incurred, with amounts included in due diligence costs
+and broken deal costs in the statement of operations.
+Recently issued accounting standards
+[The following are examples of recently issued accounting standards that a fund may elect to
+disclose, but is not required to do so. These examples are not inclusive of all recent accounting
+standards that may apply to a fund. In addition, the content of the disclosures may vary between
+funds, depending on the effective date of adoption, the transition method applied for a change in
+accounting principle, and the effects of the change on the financial statements, including any
+changes to prior-period information as a result of retrospective application. In addition, ASC
+Topic 250, Accounting Changes and Error Corrections, includes accounting and disclosure
+guidance when a change in accounting principle is required by a newly issued Codification
+update.]
+In June 2022, the FASB issued ASU 2022-03, ASC Topic 820, “Fair Value Measurement of Equity
+Securities Subject to Contractual Sale Restrictions”. The amendment clarifies that contractual sale
+restrictions should not be considered when measuring the equity security’s fair value and prohibits an
+entity from recognizing a contractual sale restriction as a separate unit of account. The amendments in
+this ASU are effective for the Fund beginning after December 15, 2024. Early adoption is permitted for
+both interim and annual financial statements that have not yet been issued or made available for
+issuance.
+[If applicable:] The Fund is currently evaluating the impact the adoption of this new accounting standard
+will have on its financial statements and related disclosures.
+[If applicable:] As of December 31, 20XX, the Fund held equity securities subject to contractual sale
+restrictions with a fair value of $XX,XXX for which the Fund is subject to an 18 month trading restriction.
+The contractual sale restriction is set to expire on June 30, 20XX.
+© 2023 KPMG LLP, a Delaware limited liability partnership and a member firm of the KPMG global organization of independent member firms affiliated with 17
+KPMG International Limited, a private English company limited by guarantee. All rights reserved. NDP416049-1B
+
+=== EXTRACTED TABLES ===
+
+--- Page 5, Table 1 ---
+Assets | 
+
+--- Page 5, Table 2 ---
+Liabilities | 
+
+--- Page 5, Table 3 ---
+(2)
+Partners’ capital | $787,240,000
+
+--- Page 6, Table 1 ---
+ | Percentage of | Cost | 
+ | partners’ |  | 
+ | capital |  | Fair value
+Investments, at fair value |  |  | 
+
+--- Page 6, Table 2 ---
+
+China
+
+--- Page 7, Table 1 ---
+ | Percentage | Cost | 
+ | of partners’ |  | 
+ | capital |  | Fair value
+Investments, at fair value |  |  | 
+
+--- Page 7, Table 2 ---
+Investments by type, at fair value | Percentage | Cost | Fair value
+ | of partners’ |  | 
+ | capital |  | 
+
+--- Page 7, Table 3 ---
+ | Percentage
+of partners’
+capital |  | 
+ |  | Cost | Fair value
+Digital assets, at fair value |  |  | 
+
+--- Page 8, Table 1 ---
+Expenses |  | 
+
+--- Page 8, Table 2 ---
+Realized and unrealized gain (loss) from investments and foreign currency | 
+
+--- Page 8, Table 3 ---
+Net income(3) | $40,660,000
+
+--- Page 9, Table 1 ---
+ |  |  | 
+ | General Partner | Limited Partners | Total
+ |  |  | 
+
+--- Page 9, Table 2 ---
+Partners’ capital, end of year | $84,219,000 | $703,021,000 | $787,240,000
+
+--- Page 10, Table 1 ---
+Cash flows from operating activities | 
+
+--- Page 10, Table 2 ---
+ | 
+Cash flows from financing activities | 
+ | 
+
+--- Page 10, Table 3 ---
+Cash and cash equivalents (including restricted cash), end of year | 
+ | $8,215,000
+ | 
+
+--- Page 11, Table 1 ---
+Statement of assets and liabilities | December 31,
+ | 20XX

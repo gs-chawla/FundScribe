@@ -1,0 +1,169 @@
+HORIZON GROWTH FUND IV, L.P.
+Quarterly Investor Report — Q4 2024
+For the Period Ended December 31, 2024
+CONFIDENTIAL — FOR LIMITED PARTNER USE ONLY
+
+================================================================================
+FUND OVERVIEW
+================================================================================
+
+Fund Name:           Horizon Growth Fund IV, L.P.
+General Partner:     Horizon Capital Partners LLC
+Strategy:            Growth Equity / Technology-Focused Buyout
+Vintage Year:        2020
+Fund Size:           $850,000,000 (USD)
+Reporting Currency:  USD
+Reporting Period:    Q4 2024 (October 1 – December 31, 2024)
+Report Date:         January 15, 2025
+
+Fund Status:         Investment Period Closed (October 2023)
+Investment Period:   3 years (2020–2023)
+Fund Term:           10 years, with two 1-year extensions
+
+================================================================================
+PERFORMANCE SUMMARY (As of December 31, 2024)
+================================================================================
+
+                              Fund          Benchmark (CA Vintage 2020)
+                              ----          ----------------------------
+Net IRR                       21.4%         14.2%
+Gross IRR                     27.8%         N/A
+TVPI (Net)                    1.83x         1.52x
+DPI                           0.48x         0.31x
+RVPI                          1.35x         1.21x
+Net Asset Value (NAV)        $1,082.4M
+Total Committed Capital       $850.0M
+Called Capital                $722.5M  (85% of committed)
+Uncalled / Unfunded           $127.5M
+Cumulative Distributions      $346.8M
+
+Performance vs. Benchmark: Fund is outperforming the Cambridge Associates
+Vintage 2020 Growth Equity median on all key metrics.
+
+================================================================================
+CASH FLOW SUMMARY (Q4 2024)
+================================================================================
+
+Capital Called in Q4 2024:        $0.0M   (Investment Period closed Oct 2023)
+Distributions in Q4 2024:        $124.5M
+  — Exit of FinTech Innovations Inc. (see Portfolio Activity below)
+  — Dividend recapitalisation from MedLink Corp
+
+Cumulative Calls (Inception):     $722.5M
+Cumulative Distributions (ITD):   $346.8M
+
+================================================================================
+PORTFOLIO SUMMARY
+================================================================================
+
+Total Investments:          16
+Active Holdings:            12
+Full Realisations:           4  (avg. gross MOIC: 3.2x)
+Write-Offs:                  0
+
+Sector Breakdown (% of NAV):
+  Software & SaaS                     39%
+  Healthcare Technology               21%
+  FinTech & Financial Services        18%
+  Industrial Technology               14%
+  Consumer Technology                  8%
+
+Geographic Exposure (% of NAV):
+  North America                       72%
+  Europe                              20%
+  Asia-Pacific                         8%
+
+================================================================================
+TOP 10 HOLDINGS (As of December 31, 2024)
+================================================================================
+
+Rank  Company                     Sector              NAV %   Cost ($M)   FMV ($M)
+----  -------                     ------              -----   ---------   --------
+  1   CloudAxis Inc.              Software/SaaS       13.2%    $72.5M     $142.8M
+  2   MedLink Corp                HealthTech          11.4%    $65.0M     $123.4M
+  3   AutomateX Ltd               Ind. Technology      9.8%    $52.0M     $106.1M
+  4   DataStream Analytics        Software/SaaS        8.5%    $48.0M      $92.0M
+  5   PurePay Financial           FinTech              7.9%    $45.5M      $85.5M
+  6   GenomeBase Corp             HealthTech           6.8%    $40.0M      $73.6M
+  7   RetailVision Inc.           Consumer Tech        5.6%    $35.0M      $60.6M
+  8   CyberSentinel Group         Software/SaaS        5.2%    $32.0M      $56.3M
+  9   Meridian Logistics Tech     Ind. Technology      4.9%    $30.0M      $53.0M
+ 10   BrightEdge Commerce         Consumer Tech        4.1%    $27.5M      $44.4M
+
+================================================================================
+PORTFOLIO ACTIVITY — Q4 2024
+================================================================================
+
+REALISATIONS:
+• FinTech Innovations Inc. (Full Exit) — December 2024
+  Sold to Visionary Capital for total consideration of $198.5M
+  Cost basis: $58.0M | Gross MOIC: 3.4x | Gross IRR: 41.2%
+  Distributed $89.3M to LPs in Q4 2024 (remainder reserved for escrow)
+  This represents the Fund's fourth and largest exit to date.
+
+NEW INVESTMENTS:
+  None — Investment Period closed October 2023.
+
+FOLLOW-ON INVESTMENTS:
+  None in Q4 2024.
+
+VALUE CREATION HIGHLIGHTS:
+• CloudAxis Inc. secured a $450M ARR milestone in November 2024, achieving
+  38% YoY revenue growth. The company expanded into APAC markets.
+• MedLink Corp completed FDA clearance for its AI-assisted diagnostic platform
+  in December 2024, opening a $3.2B addressable market expansion.
+• AutomateX Ltd signed enterprise contracts with three Fortune 500 manufacturers
+  totalling $67M in new annual recurring revenue.
+• DataStream Analytics raised a bridge round at a 1.9x step-up to the Fund's cost
+  basis, with a strategic partnership with a tier-1 cloud provider.
+
+================================================================================
+KEY RISKS & CONSIDERATIONS
+================================================================================
+
+1. Macro Environment: Elevated interest rates have compressed public SaaS
+   multiples by approximately 18% vs. peak 2021 levels. Two portfolio companies
+   use leverage and face refinancing risk in 2025–2026.
+
+2. Concentration Risk: Top 3 holdings represent 34.4% of NAV. Performance is
+   meaningfully correlated to the SaaS sector.
+
+3. Exit Environment: Public market volatility and IPO window constraints may
+   delay planned exits for CloudAxis Inc. and DataStream Analytics. The GP is
+   actively evaluating secondary sale and strategic M&A alternatives.
+
+4. Foreign Exchange: European holdings (20% of NAV) carry EUR/USD exposure.
+   The portfolio is partially hedged; a 10% EUR depreciation would reduce NAV
+   by approximately $21.6M.
+
+================================================================================
+OUTLOOK
+================================================================================
+
+Q4 2024 was a strong quarter anchored by the successful exit of FinTech
+Innovations Inc., delivering $89.3M of distributions and validating the Fund's
+thesis in financial technology. With 12 active holdings and four platforms
+approaching exit-readiness, Horizon Capital Partners anticipates material
+distribution activity in 2025.
+
+The GP remains focused on:
+  (1) Supporting top-quartile portfolio companies in scaling their GTM and
+      international expansion efforts
+  (2) Executing on exit processes for CloudAxis Inc. and PurePay Financial
+  (3) Monitoring two portfolio companies facing elevated macro headwinds and
+      working proactively with management teams on operational improvements
+
+As always, we appreciate the continued trust and partnership of our LPs.
+
+Horizon Capital Partners LLC
+January 15, 2025
+
+================================================================================
+IMPORTANT DISCLOSURES
+================================================================================
+
+This report is prepared for the exclusive use of Horizon Growth Fund IV, L.P.
+limited partners. Performance data is preliminary and unaudited. Past performance
+is not indicative of future results. IRR and MOIC calculations are based on
+actual cash flows and fair value estimates as of December 31, 2024. Benchmark
+data sourced from Cambridge Associates.

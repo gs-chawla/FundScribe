@@ -1,0 +1,30 @@
+# Environment
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Output / generated files
+output/
+*.docx
+*.json
+
+# Vector store / ChromaDB
+.chroma/
+chroma/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/

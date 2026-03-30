@@ -1,0 +1,22 @@
+# FundScribe dependencies
+
+# Anthropic SDK (core)
+anthropic>=0.40.0
+
+# Document ingestion
+pdfplumber>=0.11.0      # PDF text + table extraction (preferred)
+pypdf>=4.0.0            # PDF fallback
+pandas>=2.0.0           # CSV / Excel loading
+openpyxl>=3.1.0         # Excel (.xlsx) backend for pandas
+xlrd>=2.0.0             # Legacy Excel (.xls) backend
+
+# Document generation
+python-docx>=1.1.0      # Word document (.docx) generation
+
+# Agent mode (LangGraph)
+langgraph>=0.2.0        # LangGraph for agent orchestration
+chromadb>=0.5.0         # Vector database for RAG
+sentence-transformers>=3.0.0  # Text embeddings for RAG
+
+# Utilities
+python-dotenv>=1.0.0    # Load ANTHROPIC_API_KEY from .env file
